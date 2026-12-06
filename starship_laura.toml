@@ -1,0 +1,44 @@
+add_newline = false
+command_timeout = 500
+
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[directory]
+style = "bold cyan"
+format = "[$path]($style) "
+truncation_length = 4
+truncate_to_repo = true
+
+[git_branch]
+style = "bold purple"
+format = "[$symbol$branch]($style) "
+symbol = " "
+
+[git_status]
+style = "bright-black"
+format = "[$all_status$ahead_behind]($style) "
+
+[cmd_duration]
+min_time = 500
+style = "dimmed white"
+format = "[$duration]($style) "
+
+[character]
+success_symbol = "[⬢](bold green) "
+error_symbol = "[⬢](bold red) "
+
+# Disable slow/noisy runtime detectors
+[nodejs]
+disabled = true
+[python]
+disabled = true
+[ruby]
+disabled = true
+[package]
+disabled = true
+[golang]
+disabled = true
+[rust]
+disabled = true
+[java]
+disabled = true

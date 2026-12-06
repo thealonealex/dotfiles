@@ -1,0 +1,39 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "status_bar": {
+    "cursor_position_button": true,
+    "active_encoding_button": "non_utf8"
+  },
+  "project_panel": {
+    "button": true
+  },
+  "title_bar": {
+    "show_sign_in": false
+  },
+  "icon_theme": {
+    "mode": "system",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Frappé"
+  },
+  "disable_ai": true,
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "terminal": {
+    "font_family": "Hack Nerd Font Mono"
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": "Catppuccin Frappé",
+  "auto_install_extensions": {
+    "hackatime": true
+  },
+}
